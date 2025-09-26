@@ -1,0 +1,23 @@
+{
+	"name": "astrollama",
+	"type": "module",
+	"version": "0.0.1",
+	"scripts": {
+		"dev": "astro dev",
+		"build": "astro build",
+		"preview": "astro preview",
+		"astro": "astro"
+	},
+	"dependencies": {
+		"@astrojs/react": "^4.4.0",
+		"@types/react-dom": "^19.1.9",
+		"react": "^19.1.1",
+		"react-dom": "^19.1.1"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "2.2.4",
+		"@types/react": "^19.1.13",
+		"astro": "^5.14.0",
+		"typescript": "^5.9.2"
+	}
+}
